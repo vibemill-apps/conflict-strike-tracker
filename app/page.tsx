@@ -4,7 +4,7 @@ export default function Home() {
   const { headline, summary, sourceUrl, casualties, ceasefire, timeline } = trackerData;
 
   return (
-    <main className="min-h-screen bg-gray-950 text-gray-100 font-sans">
+    <main className="min-h-screen bg-gray-1050 text-gray-100 font-sans">
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-gray-800">
         <div className="absolute inset-0 bg-gradient-to-br from-red-950/30 via-transparent to-transparent pointer-events-none" />
